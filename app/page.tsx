@@ -54,26 +54,18 @@ export default function Home() {
 
   return (
     <>
-      <div className="scanline" />
-
       {/* Nav */}
-      <nav className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4"
-        style={{ background: "rgba(5, 15, 30, 0.8)", backdropFilter: "blur(16px)", borderBottom: "1px solid rgba(200,168,75,0.15)" }}>
-        <div className="flex items-center gap-3">
-          <span style={{ color: "var(--jpm-gold)", fontSize: "1.4rem", fontFamily: "'ITC Century', serif", fontWeight: "bold", letterSpacing: "0.05em" }}>
-            J.PONZI
-          </span>
-          <span style={{ background: "var(--jpm-blue)", color: "var(--jpm-gold)", fontSize: "0.65rem", padding: "2px 8px", border: "1px solid rgba(200,168,75,0.4)", letterSpacing: "0.15em" }}>
-            LIVE
-          </span>
-        </div>
-        <div className="flex items-center gap-4">
-          <a href="#how" style={{ color: "rgba(232,224,208,0.7)", fontSize: "0.85rem", letterSpacing: "0.1em" }}
+      <nav style={{ background: "var(--jpm-dark)", borderBottom: "1px solid rgba(200,168,75,0.2)", padding: "0 24px", height: "60px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+        <span style={{ color: "var(--jpm-gold)", fontSize: "1.3rem", fontFamily: "'ITC Century', serif", letterSpacing: "0.05em" }}>
+          J.PONZI
+        </span>
+        <div style={{ display: "flex", alignItems: "center", gap: "24px" }}>
+          <a href="#how" style={{ color: "rgba(232,224,208,0.6)", fontSize: "0.8rem", letterSpacing: "0.12em", textDecoration: "none" }}
             className="hidden sm:block hover:opacity-100 transition-opacity">
             HOW IT WORKS
           </a>
           <a href={X_COMMUNITY} target="_blank" rel="noopener noreferrer"
-            style={{ background: "var(--jpm-blue)", color: "var(--jpm-gold)", border: "1px solid rgba(200,168,75,0.5)", padding: "8px 18px", fontSize: "0.8rem", letterSpacing: "0.12em" }}
+            style={{ color: "var(--jpm-gold)", border: "1px solid rgba(200,168,75,0.4)", padding: "8px 16px", fontSize: "0.78rem", letterSpacing: "0.12em", textDecoration: "none" }}
             className="hover:opacity-80 transition-opacity">
             COMMUNITY ↗
           </a>
@@ -81,7 +73,7 @@ export default function Home() {
       </nav>
 
       {/* Ticker tape */}
-      <div className="ticker-wrap" style={{ marginTop: "64px" }}>
+      <div className="ticker-wrap">
         <div className="ticker-inner">
           {TICKER_ITEMS.map((item, i) => (
             <span key={i} style={{ padding: "0 32px", color: "var(--jpm-gold)", fontSize: "0.75rem", letterSpacing: "0.2em", fontFamily: "'ITC Century', serif" }}>
@@ -93,11 +85,8 @@ export default function Home() {
       </div>
 
       {/* Hero */}
-      <section className="money-bg" style={{ minHeight: "calc(100vh - 100px)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "80px 24px", textAlign: "center", position: "relative" }}>
-        <div style={{ position: "absolute", top: "20%", left: "10%", width: "400px", height: "400px", background: "radial-gradient(circle, rgba(10,49,97,0.4) 0%, transparent 70%)", pointerEvents: "none" }} />
-        <div style={{ position: "absolute", bottom: "20%", right: "10%", width: "300px", height: "300px", background: "radial-gradient(circle, rgba(200,168,75,0.08) 0%, transparent 70%)", pointerEvents: "none" }} />
-
-        <div style={{ position: "relative", zIndex: 1, maxWidth: "900px" }}>
+      <section style={{ minHeight: "calc(100vh - 100px)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "80px 24px", textAlign: "center" }}>
+        <div style={{ maxWidth: "900px" }}>
           <div style={{ display: "inline-flex", alignItems: "center", gap: "8px", marginBottom: "32px", padding: "6px 16px", border: "1px solid rgba(200,168,75,0.3)", background: "rgba(10,49,97,0.3)", backdropFilter: "blur(8px)" }}>
             <span className="pulse-dot" style={{ width: "6px", height: "6px", borderRadius: "50%", background: "var(--jpm-green)", display: "inline-block" }} />
             <span style={{ fontSize: "0.7rem", letterSpacing: "0.25em", color: "rgba(232,224,208,0.8)" }}>
@@ -145,10 +134,6 @@ export default function Home() {
           </div>
         </div>
 
-        <div style={{ position: "absolute", bottom: "32px", left: "50%", transform: "translateX(-50%)", display: "flex", flexDirection: "column", alignItems: "center", gap: "8px" }}>
-          <span style={{ fontSize: "0.6rem", letterSpacing: "0.25em", color: "rgba(200,168,75,0.4)" }}>SCROLL</span>
-          <div style={{ width: "1px", height: "40px", background: "linear-gradient(to bottom, rgba(200,168,75,0.4), transparent)" }} />
-        </div>
       </section>
 
       {/* Stats bar */}
@@ -264,9 +249,8 @@ export default function Home() {
       </section>
 
       {/* Community CTA */}
-      <section style={{ padding: "120px 24px", textAlign: "center", position: "relative", overflow: "hidden" }}>
-        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at center, rgba(10,49,97,0.4) 0%, transparent 70%)", pointerEvents: "none" }} />
-        <div style={{ position: "relative", zIndex: 1, maxWidth: "700px", margin: "0 auto" }}>
+      <section style={{ padding: "120px 24px", textAlign: "center" }}>
+        <div style={{ maxWidth: "700px", margin: "0 auto" }}>
           <div style={{ fontSize: "0.65rem", letterSpacing: "0.3em", color: "rgba(200,168,75,0.6)", marginBottom: "24px" }}>
             JOIN THE MOVEMENT
           </div>
